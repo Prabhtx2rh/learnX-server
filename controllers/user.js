@@ -41,7 +41,7 @@ export const register = TryCatch(async (req, res) => {
     otp,
   };
 
-  await sendMail(email, "E learning", data);
+  await sendMail(email, "learnX", data);
 
   res.status(200).json({
     message: "Otp send to your mail",
